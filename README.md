@@ -3,9 +3,9 @@
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Anyone who reads a book with a sense of obligation does not understand the art of reading."
+> "Difficulties strengthen the mind, as labor does the body."
 >
-> — Lin Yutang
+> — Seneca
 
-_Updated 2026-12-19_
+_Updated 2026-12-20_
 <!-- QUOTE:END -->
